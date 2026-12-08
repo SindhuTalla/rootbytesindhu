@@ -48,3 +48,4 @@ I am a cybersecurity enthusiast dedicated to mastering both **offensive (Red Tea
 
 * **[Project 01: Network Reconnaissance](./projects/network-recon)** — Automated network mapping and host discovery scripts.
 * **[Project 02: Linux System Navigation & Core Utilities](./projects/linux-navigation)** — Deep dive into VFS architecture, inode resolution, and CLI utilities.
+* **[Project 03: Penetration Testing Execution Standard (PTES) Study](projects/project-3.md)** — Structured analysis of the 7-phase pentesting lifecycle, modern applicability, and framework comparisons.
