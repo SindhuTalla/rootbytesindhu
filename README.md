@@ -50,4 +50,4 @@ I am a cybersecurity enthusiast dedicated to mastering both **offensive (Red Tea
 * **[Project 02: Linux System Navigation & Core Utilities](./projects/linux-navigation)** — Deep dive into VFS architecture, inode resolution, and CLI utilities.
 * **[Project 03: Penetration Testing Execution Standard (PTES) Study](projects/PTES-Study)** — Structured analysis of the 7-phase pentesting lifecycle, modern applicability, and framework comparisons.
 * **[Project 04: HTTP Status Codes in Web Behavior & Security Testing](./projects/HTTP-Status-Codes-Study)** — Analysis of `2xx`–`5xx` response codes, differential testing signals, and common interpretation pitfalls.
-** **[Project 05: AI Recon Analyst](./projects/AI-Recon-Analyst)** — AI-assisted reconnaissance and public DNS intelligence analysis using RDAP, DNS, Certificate Transparency, evidence correlation, and Gemini AI.
+* **[Project 05: AI Recon Analyst](./projects/AI-Recon-Analyst)** — AI-assisted reconnaissance and public DNS intelligence analysis using RDAP, DNS, Certificate Transparency, evidence correlation, and Gemini AI.
