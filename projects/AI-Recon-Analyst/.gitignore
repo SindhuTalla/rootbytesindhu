@@ -1,0 +1,12 @@
+venv/
+__pycache__/
+*.pyc
+.env
+
+data/*_raw.json
+data/dns_intelligence.json
+data/classified_intelligence.json
+data/evidence_intelligence.json
+data/email_security_intelligence.json
+
+data/*.json
